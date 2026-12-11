@@ -1,0 +1,1 @@
+These are untouched copies of the original LocoFlix HTML and loading page supplied for the React conversion. The live React application uses the converted components in src/pages and the unchanged CSS/JavaScript in public.
