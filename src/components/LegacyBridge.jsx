@@ -22,7 +22,7 @@ export default function LegacyBridge() {
     }
 
     const script = document.createElement('script');
-    script.src = '/portal.js';
+    script.src = import.meta.env.BASE_URL + 'portal.js';
     script.async = true;
 
     script.onload = () => {
